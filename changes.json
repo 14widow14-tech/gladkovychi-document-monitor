@@ -1,6 +1,59 @@
 {
   "events": [
     {
+      "checked_at": "2026-11-30T13:43:01+00:00",
+      "first_run": false,
+      "full_scan": false,
+      "source_ok": true,
+      "source_url": "https://gld-tg.gov.ua/docs/",
+      "pages_scanned": 41,
+      "listing_documents": 1304,
+      "documents_current": 1304,
+      "attachments_current": 2334,
+      "detail_requests": 1303,
+      "added_documents": [],
+      "changed_documents": [
+        {
+          "before": {
+            "id": "1468276",
+            "url": "https://gld-tg.gov.ua/docs/1468276/",
+            "type": "Розпорядження голови",
+            "date": "09.08.2023",
+            "number": "168-173",
+            "title": "Розпорядження сільського голови",
+            "listed_files": 1,
+            "attachments": [
+              {
+                "url": "https://rada.info/upload/users_files/04346770/docs/72046dcc17f4a4165df0deab22bc2eef.zip",
+                "label": "Файл 1 (1.2 МБ)"
+              }
+            ],
+            "detail_ok": true,
+            "content_hash": "05f8402b0147a3fde4f81264afe8dfd63f81db20d897a235552fca02582552ad"
+          },
+          "after": {
+            "id": "1468276",
+            "url": "https://gld-tg.gov.ua/docs/1468276/",
+            "type": "Категорія: Розпорядження голови",
+            "date": "09.08.2023",
+            "number": "168-173",
+            "title": "Розпорядження сільського голови",
+            "listed_files": 1,
+            "attachments": [],
+            "detail_ok": true,
+            "content_hash": "5d8499bdd0bde00c9abcfefb88ac2fe6e6d7a02418bbb0e2262d884181804865"
+          }
+        }
+      ],
+      "removed_documents": [],
+      "added_attachments": [],
+      "removed_attachments": [
+        "https://rada.info/upload/users_files/04346770/docs/72046dcc17f4a4165df0deab22bc2eef.zip"
+      ],
+      "pending_missing": [],
+      "errors": []
+    },
+    {
       "checked_at": "2026-11-27T12:22:51+00:00",
       "first_run": false,
       "full_scan": false,
