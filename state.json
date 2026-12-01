@@ -2,8 +2,8 @@
   "schema_version": 2,
   "site_name": "Гладковицька громада",
   "source_url": "https://gld-tg.gov.ua/docs/",
-  "checked_at": "2026-11-30T13:43:01+00:00",
-  "last_full_scan": "2026-11-24T13:44:25+00:00",
+  "checked_at": "2026-12-01T21:07:14+00:00",
+  "last_full_scan": "2026-12-01T21:07:14+00:00",
   "source_ok": true,
   "pages_scanned": 41,
   "page_counts": [
@@ -47,23 +47,125 @@
     32,
     32,
     32,
-    24
+    30
   ],
-  "listing_documents_count": 1304,
-  "documents_count": 1304,
-  "attachments_count": 2334,
-  "detail_requests": 1303,
+  "listing_documents_count": 1310,
+  "documents_count": 1310,
+  "attachments_count": 2342,
+  "detail_requests": 1310,
   "last_change": {
-    "added_documents": 0,
-    "changed_documents": 1,
+    "added_documents": 6,
+    "changed_documents": 2,
     "removed_documents": 0,
-    "added_attachments": 0,
-    "removed_attachments": 1
+    "added_attachments": 8,
+    "removed_attachments": 0
   },
   "pending_missing": 0,
   "missing_counts": {},
   "errors": [],
   "documents": {
+    "2553398": {
+      "id": "2553398",
+      "url": "https://gld-tg.gov.ua/docs/2553398/",
+      "type": "Рішення виконкому",
+      "date": "27.11.2026",
+      "number": "159-166",
+      "title": "Рішення виконкому від 27.11.2026",
+      "listed_files": 1,
+      "attachments": [
+        {
+          "url": "https://rada.info/upload/users_files/04346770/docs/478266592c91a1765b7d734449acbde5.zip",
+          "label": "Файл 1 (1.49 МБ)"
+        }
+      ],
+      "detail_ok": true,
+      "content_hash": "cca20674c4088ba8bb49f862522e96148d47dede21747e0c601dd81a148a5ee4"
+    },
+    "2552918": {
+      "id": "2552918",
+      "url": "https://gld-tg.gov.ua/docs/2552918/",
+      "type": "Розпорядження голови",
+      "date": "24.11.2026",
+      "number": "221-О",
+      "title": "Розпорядження сільського голови",
+      "listed_files": 1,
+      "attachments": [
+        {
+          "url": "https://rada.info/upload/users_files/04346770/docs/caa8128834dc08f49f6f1ba84348bb5d.docx",
+          "label": "Файл 1 (0.27 МБ)"
+        }
+      ],
+      "detail_ok": true,
+      "content_hash": "be15ce6d80bceecc1aa81134f463815280acac2ca8a95fb87135eb3f93ec1b5f"
+    },
+    "2552916": {
+      "id": "2552916",
+      "url": "https://gld-tg.gov.ua/docs/2552916/",
+      "type": "Розпорядження голови",
+      "date": "19.11.2026",
+      "number": "220-О",
+      "title": "Розпорядження сільського голови",
+      "listed_files": 1,
+      "attachments": [
+        {
+          "url": "https://rada.info/upload/users_files/04346770/docs/f0017d02e0b2cd793e996f65ee377be2.docx",
+          "label": "Файл 1 (0.27 МБ)"
+        }
+      ],
+      "detail_ok": true,
+      "content_hash": "e82d2fe90bbfd3f793b6bfe70f428129fcd6fb1147c562fac261438c647dd465"
+    },
+    "2552915": {
+      "id": "2552915",
+      "url": "https://gld-tg.gov.ua/docs/2552915/",
+      "type": "Розпорядження голови",
+      "date": "18.11.2026",
+      "number": "219-О",
+      "title": "Розпорядження сільського голови",
+      "listed_files": 1,
+      "attachments": [
+        {
+          "url": "https://rada.info/upload/users_files/04346770/docs/893aac9507598b057a4bc0e823676ab6.docx",
+          "label": "Файл 1 (0.27 МБ)"
+        }
+      ],
+      "detail_ok": true,
+      "content_hash": "2c959d50b4007854c72d8c97f6547f8242c0bf75765b8f60f9832350f20f2de1"
+    },
+    "2552912": {
+      "id": "2552912",
+      "url": "https://gld-tg.gov.ua/docs/2552912/",
+      "type": "Розпорядження голови",
+      "date": "18.11.2026",
+      "number": "218-О",
+      "title": "Розпорядження сільського голови",
+      "listed_files": 1,
+      "attachments": [
+        {
+          "url": "https://rada.info/upload/users_files/04346770/docs/f980810f52069bbe3ebf761eeb103f02.docx",
+          "label": "Файл 1 (0.27 МБ)"
+        }
+      ],
+      "detail_ok": true,
+      "content_hash": "12b4bd40250483fd74ad7f6c1d30f74b852f98d461ae0c321942f97b3e4a27e1"
+    },
+    "2552911": {
+      "id": "2552911",
+      "url": "https://gld-tg.gov.ua/docs/2552911/",
+      "type": "Розпорядження голови",
+      "date": "17.11.2026",
+      "number": "217-О",
+      "title": "Розпорядження сільського голови",
+      "listed_files": 1,
+      "attachments": [
+        {
+          "url": "https://rada.info/upload/users_files/04346770/docs/7352a87391f636f62401bd69831350a3.docx",
+          "label": "Файл 1 (0.27 МБ)"
+        }
+      ],
+      "detail_ok": true,
+      "content_hash": "560d0bfbf89b4cde4d1f3b58adf13b34e0223176df162166886b382dd8644510"
+    },
     "2546804": {
       "id": "2546804",
       "url": "https://gld-tg.gov.ua/docs/2546804/",
@@ -9727,14 +9829,19 @@
     "1468276": {
       "id": "1468276",
       "url": "https://gld-tg.gov.ua/docs/1468276/",
-      "type": "Категорія: Розпорядження голови",
+      "type": "Розпорядження голови",
       "date": "09.08.2023",
       "number": "168-173",
       "title": "Розпорядження сільського голови",
       "listed_files": 1,
-      "attachments": [],
+      "attachments": [
+        {
+          "url": "https://rada.info/upload/users_files/04346770/docs/72046dcc17f4a4165df0deab22bc2eef.zip",
+          "label": "Файл 1 (1.2 МБ)"
+        }
+      ],
       "detail_ok": true,
-      "content_hash": "5d8499bdd0bde00c9abcfefb88ac2fe6e6d7a02418bbb0e2262d884181804865"
+      "content_hash": "05f8402b0147a3fde4f81264afe8dfd63f81db20d897a235552fca02582552ad"
     },
     "1464710": {
       "id": "1464710",
@@ -22800,14 +22907,19 @@
     "876962": {
       "id": "876962",
       "url": "https://gld-tg.gov.ua/docs/876962/",
-      "type": "Категорія: Розпорядження голови",
+      "type": "Розпорядження голови",
       "date": "12.04.2021",
       "number": "78-О",
       "title": "Про затвердження посадових інструкцій працівників апарату виконавчого комітету Гладковицької сільської ради",
       "listed_files": 1,
-      "attachments": [],
+      "attachments": [
+        {
+          "url": "https://rada.info/upload/users_files/04346770/docs/ce97cc79af0b5b71b4e657dcfd7ebfde.docx",
+          "label": "Про затвердження посадових інструкцій працівників апарату виконавчого комітету Гладковицької сільської ради (0.04 МБ)"
+        }
+      ],
       "detail_ok": true,
-      "content_hash": "e0d890744c69189fb99ae51b0caf7fe4ac3ba05c6e5ac81ace0b01b5ac744771"
+      "content_hash": "3d0c042e1d687b9a1b5b1bfbf844a739abee6bdf2c628b5d00875450daa72992"
     },
     "876957": {
       "id": "876957",
