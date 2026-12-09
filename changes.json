@@ -1,6 +1,115 @@
 {
   "events": [
     {
+      "checked_at": "2026-12-09T16:46:08+00:00",
+      "first_run": false,
+      "full_scan": true,
+      "source_ok": true,
+      "source_url": "https://gld-tg.gov.ua/docs/",
+      "pages_scanned": 42,
+      "listing_documents": 1324,
+      "documents_current": 1324,
+      "attachments_current": 10,
+      "detail_requests": 1324,
+      "added_documents": [
+        {
+          "id": "2563061",
+          "url": "https://gld-tg.gov.ua/docs/2563061/",
+          "type": "Розпорядження голови",
+          "date": "08.12.2026",
+          "number": "235-О",
+          "title": "Розпорядження сільського голови",
+          "listed_files": 1,
+          "attachments": [],
+          "detail_ok": true,
+          "content_hash": "672b1cbf5a191d821ffe9e2e7ca6e37a59eb4005d84b01cddd57eac9e2d70166"
+        },
+        {
+          "id": "2563058",
+          "url": "https://gld-tg.gov.ua/docs/2563058/",
+          "type": "Розпорядження голови",
+          "date": "07.12.2026",
+          "number": "234-О",
+          "title": "Розпорядження сільського голови",
+          "listed_files": 1,
+          "attachments": [],
+          "detail_ok": true,
+          "content_hash": "5e77676d6a50cd70b5b110b26a47ac52b4ce790867f4931a540b440e41816c3b"
+        },
+        {
+          "id": "2563053",
+          "url": "https://gld-tg.gov.ua/docs/2563053/",
+          "type": "Розпорядження голови",
+          "date": "07.12.2026",
+          "number": "233-О",
+          "title": "Розпорядження сільського голови",
+          "listed_files": 1,
+          "attachments": [],
+          "detail_ok": true,
+          "content_hash": "3e9a612b19fab1c8b68c48d5114420754231476082230509cc19ea884ba22690"
+        }
+      ],
+      "changed_documents": [
+        {
+          "before": {
+            "id": "2515322",
+            "url": "https://gld-tg.gov.ua/docs/2515322/",
+            "type": "Категорія: Рішення виконкому",
+            "date": "16.10.2026",
+            "number": "137-152",
+            "title": "Рішення виконкому від 16.10.2026",
+            "listed_files": 1,
+            "attachments": [],
+            "detail_ok": true,
+            "content_hash": "a241a639ac7f294b99955dc825d54a68715756deb997d6cbb74d15660f30ad98"
+          },
+          "after": {
+            "id": "2515322",
+            "url": "https://gld-tg.gov.ua/docs/2515322/",
+            "type": "Рішення виконкому",
+            "date": "16.10.2026",
+            "number": "137-152",
+            "title": "Рішення виконкому від 16.10.2026",
+            "listed_files": 1,
+            "attachments": [],
+            "detail_ok": true,
+            "content_hash": "bd456f2bafe9ec7916450a9f495d6d4d51cca0a4e8b5f41b53dc9f2ba8b459de"
+          }
+        },
+        {
+          "before": {
+            "id": "1181504",
+            "url": "https://gld-tg.gov.ua/docs/1181504/",
+            "type": "Категорія: Розпорядження голови",
+            "date": "07.02.2022",
+            "number": "26-О",
+            "title": "Про внесення змін до розпису видатків бюджету Гладковицької сільської територіальної громади на 2022 рік",
+            "listed_files": 1,
+            "attachments": [],
+            "detail_ok": true,
+            "content_hash": "bd76f064f30c01fbaca74b1f4f73a6623942242f09d5fe88639fa1bf27ac93c9"
+          },
+          "after": {
+            "id": "1181504",
+            "url": "https://gld-tg.gov.ua/docs/1181504/",
+            "type": "Розпорядження голови",
+            "date": "07.02.2022",
+            "number": "26-О",
+            "title": "Про внесення змін до розпису видатків бюджету Гладковицької сільської територіальної громади на 2022 рік",
+            "listed_files": 1,
+            "attachments": [],
+            "detail_ok": true,
+            "content_hash": "549dec42946bea8c82d5c5d3cf2e4d0979f07d9840db4346b72480ff8271111a"
+          }
+        }
+      ],
+      "removed_documents": [],
+      "added_attachments": [],
+      "removed_attachments": [],
+      "pending_missing": [],
+      "errors": []
+    },
+    {
       "checked_at": "2026-12-07T13:29:01+00:00",
       "first_run": false,
       "full_scan": false,

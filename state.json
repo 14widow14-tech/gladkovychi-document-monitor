@@ -2,8 +2,8 @@
   "schema_version": 2,
   "site_name": "Гладковицька громада",
   "source_url": "https://gld-tg.gov.ua/docs/",
-  "checked_at": "2026-12-07T13:29:01+00:00",
-  "last_full_scan": "2026-12-01T21:07:14+00:00",
+  "checked_at": "2026-12-09T16:46:08+00:00",
+  "last_full_scan": "2026-12-09T16:46:08+00:00",
   "source_ok": true,
   "pages_scanned": 42,
   "page_counts": [
@@ -48,14 +48,14 @@
     32,
     32,
     32,
-    9
+    12
   ],
-  "listing_documents_count": 1321,
-  "documents_count": 1321,
+  "listing_documents_count": 1324,
+  "documents_count": 1324,
   "attachments_count": 10,
-  "detail_requests": 1321,
+  "detail_requests": 1324,
   "last_change": {
-    "added_documents": 5,
+    "added_documents": 3,
     "changed_documents": 2,
     "removed_documents": 0,
     "added_attachments": 0,
@@ -65,6 +65,42 @@
   "missing_counts": {},
   "errors": [],
   "documents": {
+    "2563061": {
+      "id": "2563061",
+      "url": "https://gld-tg.gov.ua/docs/2563061/",
+      "type": "Розпорядження голови",
+      "date": "08.12.2026",
+      "number": "235-О",
+      "title": "Розпорядження сільського голови",
+      "listed_files": 1,
+      "attachments": [],
+      "detail_ok": true,
+      "content_hash": "672b1cbf5a191d821ffe9e2e7ca6e37a59eb4005d84b01cddd57eac9e2d70166"
+    },
+    "2563058": {
+      "id": "2563058",
+      "url": "https://gld-tg.gov.ua/docs/2563058/",
+      "type": "Розпорядження голови",
+      "date": "07.12.2026",
+      "number": "234-О",
+      "title": "Розпорядження сільського голови",
+      "listed_files": 1,
+      "attachments": [],
+      "detail_ok": true,
+      "content_hash": "5e77676d6a50cd70b5b110b26a47ac52b4ce790867f4931a540b440e41816c3b"
+    },
+    "2563053": {
+      "id": "2563053",
+      "url": "https://gld-tg.gov.ua/docs/2563053/",
+      "type": "Розпорядження голови",
+      "date": "07.12.2026",
+      "number": "233-О",
+      "title": "Розпорядження сільського голови",
+      "listed_files": 1,
+      "attachments": [],
+      "detail_ok": true,
+      "content_hash": "3e9a612b19fab1c8b68c48d5114420754231476082230509cc19ea884ba22690"
+    },
     "2559018": {
       "id": "2559018",
       "url": "https://gld-tg.gov.ua/docs/2559018/",
@@ -476,14 +512,14 @@
     "2515322": {
       "id": "2515322",
       "url": "https://gld-tg.gov.ua/docs/2515322/",
-      "type": "Категорія: Рішення виконкому",
+      "type": "Рішення виконкому",
       "date": "16.10.2026",
       "number": "137-152",
       "title": "Рішення виконкому від 16.10.2026",
       "listed_files": 1,
       "attachments": [],
       "detail_ok": true,
-      "content_hash": "a241a639ac7f294b99955dc825d54a68715756deb997d6cbb74d15660f30ad98"
+      "content_hash": "bd456f2bafe9ec7916450a9f495d6d4d51cca0a4e8b5f41b53dc9f2ba8b459de"
     },
     "2500918": {
       "id": "2500918",
@@ -9593,14 +9629,14 @@
     "1181504": {
       "id": "1181504",
       "url": "https://gld-tg.gov.ua/docs/1181504/",
-      "type": "Категорія: Розпорядження голови",
+      "type": "Розпорядження голови",
       "date": "07.02.2022",
       "number": "26-О",
       "title": "Про внесення змін до розпису видатків бюджету Гладковицької сільської територіальної громади на 2022 рік",
       "listed_files": 1,
       "attachments": [],
       "detail_ok": true,
-      "content_hash": "bd76f064f30c01fbaca74b1f4f73a6623942242f09d5fe88639fa1bf27ac93c9"
+      "content_hash": "549dec42946bea8c82d5c5d3cf2e4d0979f07d9840db4346b72480ff8271111a"
     },
     "1169189": {
       "id": "1169189",
