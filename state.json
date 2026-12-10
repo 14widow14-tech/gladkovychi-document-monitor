@@ -2,7 +2,7 @@
   "schema_version": 2,
   "site_name": "Гладковицька громада",
   "source_url": "https://gld-tg.gov.ua/docs/",
-  "checked_at": "2026-12-09T16:46:08+00:00",
+  "checked_at": "2026-12-10T18:14:02+00:00",
   "last_full_scan": "2026-12-09T16:46:08+00:00",
   "source_ok": true,
   "pages_scanned": 42,
@@ -55,7 +55,7 @@
   "attachments_count": 10,
   "detail_requests": 1324,
   "last_change": {
-    "added_documents": 3,
+    "added_documents": 0,
     "changed_documents": 2,
     "removed_documents": 0,
     "added_attachments": 0,
@@ -2120,14 +2120,14 @@
     "2333750": {
       "id": "2333750",
       "url": "https://gld-tg.gov.ua/docs/2333750/",
-      "type": "Розпорядження голови",
+      "type": "Категорія: Розпорядження голови",
       "date": "10.04.2026",
       "number": "69-О",
       "title": "Розпорядження сільського голови",
       "listed_files": 1,
       "attachments": [],
       "detail_ok": true,
-      "content_hash": "37c1414d1c916c53665d140decc75aad5b636a8c8564f61f60954fe628d6f471"
+      "content_hash": "88e882792f92865048ee0a87d73d2f34e152296b486a99e28fb3eb15080f6c31"
     },
     "2333747": {
       "id": "2333747",
@@ -2168,14 +2168,14 @@
     "2320601": {
       "id": "2320601",
       "url": "https://gld-tg.gov.ua/docs/2320601/",
-      "type": "Рішення сесії",
+      "type": "Категорія: Рішення сесії",
       "date": "07.04.2026",
       "number": "1094-1129",
       "title": "Рішення 52 сесії + Протокол + Список присутніх + Поіменне голосування",
       "listed_files": 1,
       "attachments": [],
       "detail_ok": true,
-      "content_hash": "c6bb4647a200368c4d9745f3a7358c55a154d482df96a9518c5e2f0c7774b6a7"
+      "content_hash": "2d0cbde35b18913a86f0fadd614c6f650a1c854adc9ef35b50445f890df4c784"
     },
     "2318945": {
       "id": "2318945",
