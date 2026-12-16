@@ -1,6 +1,62 @@
 {
   "events": [
     {
+      "checked_at": "2026-12-16T14:24:48+00:00",
+      "first_run": false,
+      "full_scan": false,
+      "source_ok": true,
+      "source_url": "https://gld-tg.gov.ua/docs/",
+      "pages_scanned": 42,
+      "listing_documents": 1327,
+      "documents_current": 1327,
+      "attachments_current": 10,
+      "detail_requests": 1325,
+      "added_documents": [
+        {
+          "id": "2671728",
+          "url": "https://gld-tg.gov.ua/docs/2671728/",
+          "type": "Розпорядження голови",
+          "date": "14.12.2026",
+          "number": "239-О",
+          "title": "Розпорядження сільського голови",
+          "listed_files": 1,
+          "attachments": [],
+          "detail_ok": true,
+          "content_hash": "8be3ba5cf708e1f55a16351e1841ca304efba18f11cf90c2915a4f05e995ed4e"
+        },
+        {
+          "id": "2671727",
+          "url": "https://gld-tg.gov.ua/docs/2671727/",
+          "type": "Розпорядження голови",
+          "date": "14.12.2026",
+          "number": "238-О",
+          "title": "Розпорядження сільського голови",
+          "listed_files": 1,
+          "attachments": [],
+          "detail_ok": true,
+          "content_hash": "b7d9910485d602949378017d17e9edbbb411871da5d10b918db17694c7fc7ff2"
+        },
+        {
+          "id": "2671725",
+          "url": "https://gld-tg.gov.ua/docs/2671725/",
+          "type": "Розпорядження голови",
+          "date": "09.12.2026",
+          "number": "237-О",
+          "title": "Розпорядження сільського голови",
+          "listed_files": 1,
+          "attachments": [],
+          "detail_ok": true,
+          "content_hash": "2f4911b2eafba3f942c5499e0121d041e1538a68d074af59c79c54c982173344"
+        }
+      ],
+      "changed_documents": [],
+      "removed_documents": [],
+      "added_attachments": [],
+      "removed_attachments": [],
+      "pending_missing": [],
+      "errors": []
+    },
+    {
       "checked_at": "2026-12-10T18:14:02+00:00",
       "first_run": false,
       "full_scan": false,

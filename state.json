@@ -2,7 +2,7 @@
   "schema_version": 2,
   "site_name": "Гладковицька громада",
   "source_url": "https://gld-tg.gov.ua/docs/",
-  "checked_at": "2026-12-10T18:14:02+00:00",
+  "checked_at": "2026-12-16T14:24:48+00:00",
   "last_full_scan": "2026-12-09T16:46:08+00:00",
   "source_ok": true,
   "pages_scanned": 42,
@@ -48,15 +48,15 @@
     32,
     32,
     32,
-    12
+    15
   ],
-  "listing_documents_count": 1324,
-  "documents_count": 1324,
+  "listing_documents_count": 1327,
+  "documents_count": 1327,
   "attachments_count": 10,
-  "detail_requests": 1324,
+  "detail_requests": 1325,
   "last_change": {
-    "added_documents": 0,
-    "changed_documents": 2,
+    "added_documents": 3,
+    "changed_documents": 0,
     "removed_documents": 0,
     "added_attachments": 0,
     "removed_attachments": 0
@@ -65,6 +65,42 @@
   "missing_counts": {},
   "errors": [],
   "documents": {
+    "2671728": {
+      "id": "2671728",
+      "url": "https://gld-tg.gov.ua/docs/2671728/",
+      "type": "Розпорядження голови",
+      "date": "14.12.2026",
+      "number": "239-О",
+      "title": "Розпорядження сільського голови",
+      "listed_files": 1,
+      "attachments": [],
+      "detail_ok": true,
+      "content_hash": "8be3ba5cf708e1f55a16351e1841ca304efba18f11cf90c2915a4f05e995ed4e"
+    },
+    "2671727": {
+      "id": "2671727",
+      "url": "https://gld-tg.gov.ua/docs/2671727/",
+      "type": "Розпорядження голови",
+      "date": "14.12.2026",
+      "number": "238-О",
+      "title": "Розпорядження сільського голови",
+      "listed_files": 1,
+      "attachments": [],
+      "detail_ok": true,
+      "content_hash": "b7d9910485d602949378017d17e9edbbb411871da5d10b918db17694c7fc7ff2"
+    },
+    "2671725": {
+      "id": "2671725",
+      "url": "https://gld-tg.gov.ua/docs/2671725/",
+      "type": "Розпорядження голови",
+      "date": "09.12.2026",
+      "number": "237-О",
+      "title": "Розпорядження сільського голови",
+      "listed_files": 1,
+      "attachments": [],
+      "detail_ok": true,
+      "content_hash": "2f4911b2eafba3f942c5499e0121d041e1538a68d074af59c79c54c982173344"
+    },
     "2563061": {
       "id": "2563061",
       "url": "https://gld-tg.gov.ua/docs/2563061/",
