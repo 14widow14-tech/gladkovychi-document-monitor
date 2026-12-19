@@ -1,6 +1,38 @@
 {
   "events": [
     {
+      "checked_at": "2026-12-19T09:14:44+00:00",
+      "first_run": false,
+      "full_scan": false,
+      "source_ok": true,
+      "source_url": "https://gld-tg.gov.ua/docs/",
+      "pages_scanned": 42,
+      "listing_documents": 1328,
+      "documents_current": 1328,
+      "attachments_current": 10,
+      "detail_requests": 1328,
+      "added_documents": [
+        {
+          "id": "2685848",
+          "url": "https://gld-tg.gov.ua/docs/2685848/",
+          "type": "Проекти рішень",
+          "date": "18.12.2026",
+          "number": "б/н",
+          "title": "Проекти рішень 56 сесії",
+          "listed_files": 1,
+          "attachments": [],
+          "detail_ok": true,
+          "content_hash": "ef760062fc26024fd6d80766a63a4c8f23b38e1db3009763a02b2e2c023d7708"
+        }
+      ],
+      "changed_documents": [],
+      "removed_documents": [],
+      "added_attachments": [],
+      "removed_attachments": [],
+      "pending_missing": [],
+      "errors": []
+    },
+    {
       "checked_at": "2026-12-17T09:52:44+00:00",
       "first_run": false,
       "full_scan": true,
