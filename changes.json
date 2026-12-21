@@ -1,6 +1,78 @@
 {
   "events": [
     {
+      "checked_at": "2026-12-21T10:37:25+00:00",
+      "first_run": false,
+      "full_scan": false,
+      "source_ok": true,
+      "source_url": "https://gld-tg.gov.ua/docs/",
+      "pages_scanned": 42,
+      "listing_documents": 1328,
+      "documents_current": 1328,
+      "attachments_current": 10,
+      "detail_requests": 1328,
+      "added_documents": [],
+      "changed_documents": [
+        {
+          "before": {
+            "id": "2671727",
+            "url": "https://gld-tg.gov.ua/docs/2671727/",
+            "type": "Розпорядження голови",
+            "date": "14.12.2026",
+            "number": "238-О",
+            "title": "Розпорядження сільського голови",
+            "listed_files": 1,
+            "attachments": [],
+            "detail_ok": true,
+            "content_hash": "b7d9910485d602949378017d17e9edbbb411871da5d10b918db17694c7fc7ff2"
+          },
+          "after": {
+            "id": "2671727",
+            "url": "https://gld-tg.gov.ua/docs/2671727/",
+            "type": "Категорія: Розпорядження голови",
+            "date": "14.12.2026",
+            "number": "238-О",
+            "title": "Розпорядження сільського голови",
+            "listed_files": 1,
+            "attachments": [],
+            "detail_ok": true,
+            "content_hash": "49b62d9d330eff26929a0f9a3faac1d7fe084cb91d812881db4057b85f5d4065"
+          }
+        },
+        {
+          "before": {
+            "id": "1419088",
+            "url": "https://gld-tg.gov.ua/docs/1419088/",
+            "type": "протокол",
+            "date": "05.06.2023",
+            "number": "-",
+            "title": "Протокол засідання депутатської комісії",
+            "listed_files": 1,
+            "attachments": [],
+            "detail_ok": true,
+            "content_hash": "fd562aa949ee90abf691b06624bbf68c40e6024b5f8572e207b18169815d0f32"
+          },
+          "after": {
+            "id": "1419088",
+            "url": "https://gld-tg.gov.ua/docs/1419088/",
+            "type": "Категорія: протокол",
+            "date": "05.06.2023",
+            "number": "-",
+            "title": "Протокол засідання депутатської комісії",
+            "listed_files": 1,
+            "attachments": [],
+            "detail_ok": true,
+            "content_hash": "46f35b149ac404223f5b9026585375411a3d38e963bdb19dd3a313449e42d426"
+          }
+        }
+      ],
+      "removed_documents": [],
+      "added_attachments": [],
+      "removed_attachments": [],
+      "pending_missing": [],
+      "errors": []
+    },
+    {
       "checked_at": "2026-12-19T09:14:44+00:00",
       "first_run": false,
       "full_scan": false,
