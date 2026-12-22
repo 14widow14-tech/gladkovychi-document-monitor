@@ -2,7 +2,7 @@
   "schema_version": 2,
   "site_name": "Гладковицька громада",
   "source_url": "https://gld-tg.gov.ua/docs/",
-  "checked_at": "2026-12-21T10:37:25+00:00",
+  "checked_at": "2026-12-22T10:16:17+00:00",
   "last_full_scan": "2026-12-17T09:52:44+00:00",
   "source_ok": true,
   "pages_scanned": 42,
@@ -53,7 +53,7 @@
   "listing_documents_count": 1328,
   "documents_count": 1328,
   "attachments_count": 10,
-  "detail_requests": 1328,
+  "detail_requests": 1327,
   "last_change": {
     "added_documents": 0,
     "changed_documents": 2,
@@ -92,14 +92,14 @@
     "2671727": {
       "id": "2671727",
       "url": "https://gld-tg.gov.ua/docs/2671727/",
-      "type": "Категорія: Розпорядження голови",
+      "type": "Розпорядження голови",
       "date": "14.12.2026",
       "number": "238-О",
       "title": "Розпорядження сільського голови",
       "listed_files": 1,
       "attachments": [],
       "detail_ok": true,
-      "content_hash": "49b62d9d330eff26929a0f9a3faac1d7fe084cb91d812881db4057b85f5d4065"
+      "content_hash": "b7d9910485d602949378017d17e9edbbb411871da5d10b918db17694c7fc7ff2"
     },
     "2671725": {
       "id": "2671725",
@@ -9713,14 +9713,14 @@
     "1161392": {
       "id": "1161392",
       "url": "https://gld-tg.gov.ua/docs/1161392/",
-      "type": "Розпорядження голови",
+      "type": "Категорія: Розпорядження голови",
       "date": "01.02.2022",
       "number": "24-О",
       "title": "Про виплату матеріальної допомоги мешканцям територіальної громади Гладковицької сільської ради – учасникам бойових дій на території інших держав",
       "listed_files": 1,
       "attachments": [],
       "detail_ok": true,
-      "content_hash": "615a48b5e3ca07ec8da0322ece5c852b05ee0c259577a9e227ae3d297af8269d"
+      "content_hash": "32d2c4cb840c1398761fc3f930e7d91b5c8154f70c3cfa729e6d094007d051ec"
     },
     "1161391": {
       "id": "1161391",
