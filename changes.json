@@ -1,6 +1,52 @@
 {
   "events": [
     {
+      "checked_at": "2026-12-23T10:03:02+00:00",
+      "first_run": false,
+      "full_scan": false,
+      "source_ok": true,
+      "source_url": "https://gld-tg.gov.ua/docs/",
+      "pages_scanned": 42,
+      "listing_documents": 1328,
+      "documents_current": 1328,
+      "attachments_current": 10,
+      "detail_requests": 1326,
+      "added_documents": [],
+      "changed_documents": [
+        {
+          "before": {
+            "id": "1029238",
+            "url": "https://gld-tg.gov.ua/docs/1029238/",
+            "type": "Рішення сесії",
+            "date": "16.03.2021",
+            "number": "127-6/21",
+            "title": "Про затвердження проекту землеустрою щодо відведення земельної ділянки у власність гр. Швець М.І. для ведення особистого селянського господарства на території села Сташки, Овруцького району, Житомирської області",
+            "listed_files": 1,
+            "attachments": [],
+            "detail_ok": true,
+            "content_hash": "8a3026f3ea46db91d8d7f8636c7119eab23914d6788309e9d10a8f8b0e18fae4"
+          },
+          "after": {
+            "id": "1029238",
+            "url": "https://gld-tg.gov.ua/docs/1029238/",
+            "type": "Категорія: Рішення сесії",
+            "date": "16.03.2021",
+            "number": "127-6/21",
+            "title": "Про затвердження проекту землеустрою щодо відведення земельної ділянки у власність гр. Швець М.І. для ведення особистого селянського господарства на території села Сташки, Овруцького району, Житомирської області",
+            "listed_files": 1,
+            "attachments": [],
+            "detail_ok": true,
+            "content_hash": "0073fd3d406b929cd495e557d888883585ea34c79d879166eb89664f193f7716"
+          }
+        }
+      ],
+      "removed_documents": [],
+      "added_attachments": [],
+      "removed_attachments": [],
+      "pending_missing": [],
+      "errors": []
+    },
+    {
       "checked_at": "2026-12-22T10:16:17+00:00",
       "first_run": false,
       "full_scan": false,

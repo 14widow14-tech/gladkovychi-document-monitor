@@ -2,7 +2,7 @@
   "schema_version": 2,
   "site_name": "Гладковицька громада",
   "source_url": "https://gld-tg.gov.ua/docs/",
-  "checked_at": "2026-12-22T10:16:17+00:00",
+  "checked_at": "2026-12-23T10:03:02+00:00",
   "last_full_scan": "2026-12-17T09:52:44+00:00",
   "source_ok": true,
   "pages_scanned": 42,
@@ -53,10 +53,10 @@
   "listing_documents_count": 1328,
   "documents_count": 1328,
   "attachments_count": 10,
-  "detail_requests": 1327,
+  "detail_requests": 1326,
   "last_change": {
     "added_documents": 0,
-    "changed_documents": 2,
+    "changed_documents": 1,
     "removed_documents": 0,
     "added_attachments": 0,
     "removed_attachments": 0
@@ -11614,14 +11614,14 @@
     "1029238": {
       "id": "1029238",
       "url": "https://gld-tg.gov.ua/docs/1029238/",
-      "type": "Рішення сесії",
+      "type": "Категорія: Рішення сесії",
       "date": "16.03.2021",
       "number": "127-6/21",
       "title": "Про затвердження проекту землеустрою щодо відведення земельної ділянки у власність гр. Швець М.І. для ведення особистого селянського господарства на території села Сташки, Овруцького району, Житомирської області",
       "listed_files": 1,
       "attachments": [],
       "detail_ok": true,
-      "content_hash": "8a3026f3ea46db91d8d7f8636c7119eab23914d6788309e9d10a8f8b0e18fae4"
+      "content_hash": "0073fd3d406b929cd495e557d888883585ea34c79d879166eb89664f193f7716"
     },
     "1029211": {
       "id": "1029211",
