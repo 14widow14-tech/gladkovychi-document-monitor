@@ -2,8 +2,8 @@
   "schema_version": 2,
   "site_name": "Гладковицька громада",
   "source_url": "https://gld-tg.gov.ua/docs/",
-  "checked_at": "2026-12-23T10:03:02+00:00",
-  "last_full_scan": "2026-12-17T09:52:44+00:00",
+  "checked_at": "2026-12-24T10:24:59+00:00",
+  "last_full_scan": "2026-12-24T10:24:59+00:00",
   "source_ok": true,
   "pages_scanned": 42,
   "page_counts": [
@@ -53,10 +53,10 @@
   "listing_documents_count": 1328,
   "documents_count": 1328,
   "attachments_count": 10,
-  "detail_requests": 1326,
+  "detail_requests": 1328,
   "last_change": {
     "added_documents": 0,
-    "changed_documents": 1,
+    "changed_documents": 3,
     "removed_documents": 0,
     "added_attachments": 0,
     "removed_attachments": 0
@@ -6668,14 +6668,14 @@
     "1419088": {
       "id": "1419088",
       "url": "https://gld-tg.gov.ua/docs/1419088/",
-      "type": "Категорія: протокол",
+      "type": "протокол",
       "date": "05.06.2023",
       "number": "-",
       "title": "Протокол засідання депутатської комісії",
       "listed_files": 1,
       "attachments": [],
       "detail_ok": true,
-      "content_hash": "46f35b149ac404223f5b9026585375411a3d38e963bdb19dd3a313449e42d426"
+      "content_hash": "fd562aa949ee90abf691b06624bbf68c40e6024b5f8572e207b18169815d0f32"
     },
     "1418871": {
       "id": "1418871",
@@ -9713,14 +9713,14 @@
     "1161392": {
       "id": "1161392",
       "url": "https://gld-tg.gov.ua/docs/1161392/",
-      "type": "Категорія: Розпорядження голови",
+      "type": "Розпорядження голови",
       "date": "01.02.2022",
       "number": "24-О",
       "title": "Про виплату матеріальної допомоги мешканцям територіальної громади Гладковицької сільської ради – учасникам бойових дій на території інших держав",
       "listed_files": 1,
       "attachments": [],
       "detail_ok": true,
-      "content_hash": "32d2c4cb840c1398761fc3f930e7d91b5c8154f70c3cfa729e6d094007d051ec"
+      "content_hash": "615a48b5e3ca07ec8da0322ece5c852b05ee0c259577a9e227ae3d297af8269d"
     },
     "1161391": {
       "id": "1161391",
@@ -11614,14 +11614,14 @@
     "1029238": {
       "id": "1029238",
       "url": "https://gld-tg.gov.ua/docs/1029238/",
-      "type": "Категорія: Рішення сесії",
+      "type": "Рішення сесії",
       "date": "16.03.2021",
       "number": "127-6/21",
       "title": "Про затвердження проекту землеустрою щодо відведення земельної ділянки у власність гр. Швець М.І. для ведення особистого селянського господарства на території села Сташки, Овруцького району, Житомирської області",
       "listed_files": 1,
       "attachments": [],
       "detail_ok": true,
-      "content_hash": "0073fd3d406b929cd495e557d888883585ea34c79d879166eb89664f193f7716"
+      "content_hash": "8a3026f3ea46db91d8d7f8636c7119eab23914d6788309e9d10a8f8b0e18fae4"
     },
     "1029211": {
       "id": "1029211",
